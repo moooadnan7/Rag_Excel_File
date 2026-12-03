@@ -1,0 +1,7 @@
+langchain-core
+langchain-ollama
+langchain-chroma
+fastapi
+uvicorn
+pandas
+openpyxl
